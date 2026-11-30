@@ -28,7 +28,7 @@ The production files are generated in `dist/`.
 The WhatsApp number is configured in `src/App.jsx`:
 
 ```js
-const WHATSAPP_NUMBER = "254185208408";
+const WHATSAPP_NUMBER = "254748724519";
 ```
 
 All order and enquiry buttons use `https://wa.me/` with pre-filled messages.

@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "254185208408";
+export const WHATSAPP_NUMBER = "254748724519";
 
 export function whatsappLink(message) {
   const base = `https://wa.me/${WHATSAPP_NUMBER}`;

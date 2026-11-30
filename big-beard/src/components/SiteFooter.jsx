@@ -23,7 +23,7 @@ export default function SiteFooter() {
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a6.6 6.6 0 0 1-4.1-1.4v8.1a6.1 6.1 0 1 1-5.3-6.1v3.4a2.8 2.8 0 1 0 2 2.7V2h3.3c.2 2.2 1.8 4.1 4.1 4.5v.7Z"/></svg>
           </a>
         </nav>
-        <p className="copyright">? {new Date().getFullYear()} Big Beard. All rights reserved.</p>
+        <p className="copyright">© {new Date().getFullYear()} Big Beard. All rights reserved.</p>
       </div>
     </footer>
   );

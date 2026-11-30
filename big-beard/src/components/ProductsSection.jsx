@@ -6,14 +6,22 @@ import { whatsappLink } from "../links.js";
 function ProductCard({ product }) {
   return (
     <article className="product-card">
-      <div className="product-image">
-        <img src={product.image} alt={product.imageAlt} loading="lazy" />
-      </div>
+      {product.images ? (
+        <div className="product-image product-image--gallery">
+          {product.images.map((image) => (
+            <img key={image.src} src={image.src} alt={image.alt} loading="lazy" />
+          ))}
+        </div>
+      ) : (
+        <div className="product-image">
+          <img src={product.image} alt={product.imageAlt} loading="lazy" />
+        </div>
+      )}
       <div className="product-copy">
         <span className="eyebrow">{product.tag}</span>
         <h3>{product.name}</h3>
         <p>{product.description}</p>
-        <div className="product-price">{product.price}<span>{product.size}</span></div>
+        <div className="product-price">{product.price}{product.size && <span>{product.size}</span>}</div>
         <span className="delivery-note">Delivery included</span>
         <Button href={whatsappLink(product.message)}>{product.action}</Button>
       </div>
