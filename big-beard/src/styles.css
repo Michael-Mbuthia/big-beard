@@ -122,21 +122,14 @@ h1 em { color: #a8bd5b; font-style: normal; }
   align-items: center;
   min-height: 420px;
 }
-.hero-art::before {
-  content: "";
-  position: absolute;
-  width: min(410px, 90%);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: #25291e;
-  border: 1px solid #50583a;
-}
+.hero-art::before { display: none; }
 .hero-art img {
   position: relative;
   width: min(360px, 90%);
   height: 440px;
   object-fit: contain;
   object-position: center;
+  filter: drop-shadow(0 0 3px #f5f3ec);
 }
 
 .section { padding: 88px 0; }

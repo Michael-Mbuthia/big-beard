@@ -16,7 +16,7 @@ export default function HeroSection() {
           </div>
         </div>
         <div className="hero-art">
-          <img src="/images/brand-logo.png" alt="Big Beard illustrated brand mark" />
+          <img src="/images/brand-logo-cutout.png" alt="Big Beard illustrated brand mark" />
         </div>
       </div>
     </section>

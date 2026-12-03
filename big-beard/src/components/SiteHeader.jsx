@@ -7,7 +7,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="container nav-wrap">
         <a className="brand" href="#home" aria-label="Big Beard home">
-          <img src="/images/brand-logo.png" alt="Big Beard" />
+          <img src="/images/brand-logo-cutout.png" alt="Big Beard" />
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#products">Products</a>

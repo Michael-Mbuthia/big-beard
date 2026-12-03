@@ -6,7 +6,7 @@ export default function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-inner">
         <div className="footer-brand-wrap">
-          <img className="footer-logo" src="/images/brand-logo.png" alt="Big Beard" />
+          <img className="footer-logo" src="/images/brand-logo-cutout.png" alt="Big Beard" />
           <p>Premium beard care essentials.</p>
         </div>
         <nav className="social-links" aria-label="Big Beard social media">
